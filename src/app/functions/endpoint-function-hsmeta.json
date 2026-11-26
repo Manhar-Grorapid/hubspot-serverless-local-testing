@@ -1,0 +1,12 @@
+{
+  "uid": "update_enrollment_function",
+  "type": "app-function",
+  "config": {
+    "entrypoint": "/app/functions/NewEndpointFunction.js",
+    "endpoint": {
+      "path": "/api/update-enrollment",
+      "methods": ["POST"]
+    },
+    "secretKeys": []
+  }
+}

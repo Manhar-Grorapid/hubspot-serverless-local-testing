@@ -1,0 +1,5 @@
+{
+  "name": "hubspot-serverless-local-testing",
+  "srcDir": "src",
+  "platformVersion": "2026.09"
+}

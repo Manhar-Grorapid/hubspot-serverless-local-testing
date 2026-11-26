@@ -1,0 +1,14 @@
+{
+  "uid": "update_enrollment_app",
+  "type": "app",
+  "config": {
+    "description": "Example: test a HubSpot serverless function locally before uploading.",
+    "name": "Update Enrollment Demo",
+    "distribution": "private",
+    "auth": {
+      "type": "static",
+      "redirectUrls": ["http://localhost:3000/oauth-callback"],
+      "requiredScopes": ["crm.objects.contacts.read"]
+    }
+  }
+}
